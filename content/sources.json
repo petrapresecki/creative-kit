@@ -5,7 +5,8 @@
     { "name": "Godly", "url": "https://godly.website/", "note": "Web design inspiration with live previews" },
     { "name": "Httpster", "url": "https://httpster.net", "note": "Curated sites, filterable by type and style" },
     { "name": "Mindsparkle Mag", "url": "https://mindsparklemag.com/websites", "note": "A website of the day, with write-ups" },
-    { "name": "Woo-hu", "url": "https://woo-hu.com/", "note": "Curated web and design inspiration" }
+    { "name": "Woo-hu", "url": "https://woo-hu.com/", "note": "Curated web and design inspiration" },
+    { "name": "Database™", "url": "https://www.instagram.com/thedatabase.co", "note": "Digital-first branding: identities shown as motion, with the studio credited on every post. See content/research/digital-first-branding.md" }
   ],
   "fonts": [
     { "name": "ABC Dinamo", "url": "https://abcdinamo.com/", "note": "Really good grotesks, monos and serifs (Diatype, Favorit, Monument Grotesk…). Paid licences, with trial fonts for mockups" },

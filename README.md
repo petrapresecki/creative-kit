@@ -78,6 +78,8 @@ Galleries with good website inspo (especially **[minimal.gallery](https://minima
 
 Fonts: [ABC Dinamo](https://abcdinamo.com/) (paid, with trial fonts for mockups).
 
+Branding for screens: [content/research/digital-first-branding.md](content/research/digital-first-branding.md) is what digital-first branding is, what it's made of, how to approach it and a practice path. See it on [Database™](https://www.instagram.com/thedatabase.co).
+
 Tools: GSAP and Lenis for motion, three.js for 3D, and [p5.js](https://p5js.org/) when I want something generative or drawn (patterns, particles, type made of shapes).
 
 Polishing a site: [content/research/polish.md](content/research/polish.md) is the checklist, the traps and what my feedback taught, and `scripts/browser/` checks any site in headless Chrome:
