@@ -58,4 +58,4 @@ export interface Source {
 }
 
 /** Where to go looking: site galleries, type foundries and tools to make things with */
-export const sources = sourcesJson as { galleries: Source[]; fonts: Source[]; tools: Source[] }
+export const sources = sourcesJson as { galleries: Source[]; fonts: Source[]; colors: Source[]; tools: Source[] }

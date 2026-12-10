@@ -21,6 +21,10 @@
     { "name": "Atipo Foundry", "url": "https://www.atipofoundry.com/", "note": "Pay what you want, including nothing" },
     { "name": "Pangram Pangram", "url": "https://pangrampangram.com/", "note": "Neue Montreal, Editorial New. Free trials for mockups only; commercial use needs a paid licence" }
   ],
+  "colors": [
+    { "name": "Sanzo Wada, A Dictionary of Color Combinations", "url": "https://sanzowada.app/", "note": "348 combinations of 2–4 colours from a 1933 Japanese colour book. Earthy, printed, unusual pairings, not the usual digital palettes. Hex values on wada-sanzo-colors.com, JSON data in mattdesl/dictionary-of-colour-combinations", "favourite": true },
+    { "name": "Radix Colors", "url": "https://www.radix-ui.com/colors", "note": "Open colour system for design systems: every colour as a 12-step scale with a job per step (1 page background, 6 borders, 9 solid, 11–12 text), light and dark. Tinted greys worth using: olive, sand, mauve, slate. Its custom palette tool builds a full scale from your own colour" }
+  ],
   "tools": [
     { "name": "Space Type Generator", "url": "https://spacetypegenerator.com/", "note": "Kinetic type in the browser: type on a path, ribbons, stretch and repeat, exported as video. Good for trying a type motion before building it with GSAP or p5.js" },
     { "name": "GridType", "url": "https://grid-type.com/", "note": "Draw a typeface on a modular grid and download it as a font. For headline lettering made of shapes" },
